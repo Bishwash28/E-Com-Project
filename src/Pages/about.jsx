@@ -1,5 +1,4 @@
-import { div } from "framer-motion/client";
-
+// import { div } from "framer-motion/client";
 
 const About = () => {
   return (
@@ -15,7 +14,7 @@ const About = () => {
           Our mission is to provide a seamless, user-friendly shopping
           experience that allows you to effortlessly browse, select, and
           purchase products from the comfort of your own home. At Koseelee, we
-          believe in the power of choice and convenience, and that's why our
+          believe in the power of choice and convenience, and that why our
           catalog is constantly expanding with new and exciting products to keep
           up with your evolving tastes and preferences.
         </p>
@@ -32,7 +31,7 @@ const About = () => {
           <p className="text-lg pt-2">
             {" "}
             We pride ourselves on offering an extensive selection of products,
-            ensuring you find exactly what you're looking for, no matter your
+            ensuring you find exactly what you are looking for, no matter your
             preferences.
           </p>
         </div>

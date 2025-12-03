@@ -1,4 +1,3 @@
-
 import { Carousel, IconButton } from "@material-tailwind/react";
 import { useState } from "react";
 
@@ -58,22 +57,22 @@ export function CarouselCustomArrows() {
             </svg>
           </IconButton>
         )}
-        autoplay={autoplay}  // Enable autoplay
-        loop={true}          // Enable looping
-        interval={3000}      // Time in ms for each slide
+        autoplay={autoplay} // Enable autoplay
+        loop={true} // Enable looping
+        interval={3000} // Time in ms for each slide
       >
         <img
-          src="/public/image copy 6.png"
+          src="/image copy 6.png"
           alt="image 1"
           className="h-150 w-full object-fill"
         />
         <img
-          src="/public/image copy 5.png"
+          src="/image copy 5.png"
           alt="image 2"
           className="h-full w-full object-fill"
         />
         <img
-          src="/public/image copy 7.png"
+          src="/image copy 7.png"
           alt="image 3"
           className="h-full w-full object-cover"
         />

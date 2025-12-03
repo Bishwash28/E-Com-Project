@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-import { MdOutlineFavoriteBorder } from "react-icons/md";
+// import { MdOutlineFavoriteBorder } from "react-icons/md";
 import { CarouselCustomArrows } from "../components/coursoreal";
 
-const cartcolor = () => {
-  return <MdOutlineFavoriteBorder className="bg-red-600" />;
-};
+// const cartcolor = () => {
+//   return <MdOutlineFavoriteBorder className="bg-red-600" />;
+// };
 
 const Home = () => {
   const [data, setdata] = useState([]);
