@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import clsx from "clsx";
 
-const addProductFormSchema = object({
+const AddProductFormSchema = object({
   title: string({
     required_error: "*Please enter a title",
   }),
@@ -22,7 +22,7 @@ const addProductFormSchema = object({
 });
 
 // Function to add product
-const addProduct = async (product) => {
+const AddProduct = async (product) => {
   console.log("product.............", product);
   const response = await fetch("https://fakestoreapi.com/products", {
     method: "POST",
@@ -42,7 +42,7 @@ const addProduct = async (product) => {
 const AddProductForm = () => {
   const client = useQueryClient();
   const mutation = useMutation({
-    mutationFn: addProduct,
+    mutationFn: AddProduct,
     onSuccess: (data) => {
       console.log("Product added successfully:", data);
       alert("Product added successfully");
@@ -86,7 +86,7 @@ const AddProductForm = () => {
         });
         resetForm();
       }}
-      validationSchema={toFormikValidationSchema(addProductFormSchema)}
+      validationSchema={toFormikValidationSchema(AddProductFormSchema)}
     >
       {({ errors, setFieldValue }) => (
         <Form>
