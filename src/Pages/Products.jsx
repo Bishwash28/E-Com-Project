@@ -1,9 +1,10 @@
 import { IoMdCloseCircle } from "react-icons/io";
-import AddProductForm from "../forms/addproductform";
+
 import Modal from "../components/modal";
 import { useState } from "react";
 import UpdateRemove from "../components/updateanddelete";
 import { IoIosAddCircleOutline } from "react-icons/io";
+import AddProductForm from "../forms/AddProductForms";
 
 const Products = () => {
   const [OpenModal, setOpenModal] = useState(false);
